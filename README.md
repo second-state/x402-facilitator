@@ -11,7 +11,7 @@ It speaks **x402 v2**, the version in Coinbase's current spec and SDKs, with the
 
 Public instance (being set up): `https://scan.shibfun.app/x402` · Status page: [shibwatch.shibfun.app/x402](https://shibwatch.shibfun.app/x402)
 
-> **Replaces the old fork.** The previous code here (tag [`legacy-v1`](https://github.com/Testingtester2/x402-facilitator/tree/legacy-v1)) spoke only x402 v1 with a custom Permit2 payload, and its extra `native` scheme accepted any earlier BONE transfer to the merchant as payment, with no replay protection. Don't run it. This version has no `native` scheme.
+> **Replaces the old fork.** The previous code here (commit [`0a19c29`](https://github.com/Testingtester2/x402-facilitator/tree/0a19c2989f42f4c155b60abda5266e54a4047c3a)) spoke only x402 v1 with a custom Permit2 payload, and its extra `native` scheme accepted any earlier BONE transfer to the merchant as payment, with no replay protection. Don't run it. This version has no `native` scheme.
 
 ## Run it
 
