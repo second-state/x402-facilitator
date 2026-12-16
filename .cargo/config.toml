@@ -1,2 +1,0 @@
-[patch.crates-io]
-x402-facilitator = { path = "." }

@@ -1,7 +1,13 @@
-/target/
+target/
 .idea/
 .env
 crates/*/target/
+facilitator/target/
+facilitator/config.json
 examples/*/.env
-log/
-*.log
+protocol-conformance/node_modules/
+protocol-conformance/.env
+
+# Shibarium
+shibarium/.env
+.env

@@ -1,0 +1,18 @@
+# Shibarium x402 facilitator. Put FACILITATOR_PRIVATE_KEY in shibarium/.env (never commit it).
+services:
+  facilitator:
+    build: .
+    image: x402-facilitator-shibarium
+    command: ["--config", "/config/config.json"]
+    env_file: shibarium/.env
+    volumes:
+      - ./shibarium/config.json:/config/config.json:ro
+    ports:
+      - "127.0.0.1:8080:8080"
+    restart: unless-stopped
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    mem_limit: 512m
+    cpus: 1.0

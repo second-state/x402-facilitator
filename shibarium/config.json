@@ -1,0 +1,12 @@
+{
+  "port": 8080,
+  "host": "0.0.0.0",
+  "chains": {
+    "eip155:109": {
+      "eip1559": true,
+      "signers": ["$FACILITATOR_PRIVATE_KEY"],
+      "rpc": [{ "http": "https://rpc.shibarium.shib.io", "rate_limit": 20 }]
+    }
+  },
+  "schemes": [{ "id": "v2-eip155-exact", "chains": "eip155:109" }]
+}

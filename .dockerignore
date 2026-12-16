@@ -3,6 +3,9 @@ target/
 *.rs.bk
 *.log
 .env
-docker-compose.yaml
-log/
-*.log
+facilitator/.env
+facilitator/config.json
+facilitator/*/target/
+examples/*/.env
+protocol-conformance/node_modules/
+protocol-conformance/.env
